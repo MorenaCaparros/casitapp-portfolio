@@ -1,0 +1,11 @@
+node_modules
+dist
+.expo
+supabase/.temp
+src/types/database.ts
+package-lock.json
+# Archivos protegidos: solo se cambian con aprobación del usuario (ver hooks)
+CLAUDE.md
+AGENTS.md
+.claude/
+firebase/

@@ -1,0 +1,519 @@
+{
+  "common": {
+    "loading": "Cargando…",
+    "cancel": "Cancelar",
+    "back": "Volver",
+    "retry": "Reintentar",
+    "signOut": "Cerrar sesión",
+    "delete": "Eliminar"
+  },
+  "errors": {
+    "generic": "Algo salió mal. Probá de nuevo en un rato.",
+    "network": "No hay conexión. Revisá internet y probá de nuevo.",
+    "invalidCredentials": "El email o la contraseña no son correctos.",
+    "userExists": "Ya existe una cuenta con ese email. Entrá con tu contraseña.",
+    "weakPassword": "La contraseña es muy débil. Usá al menos 8 caracteres.",
+    "emailNotConfirmed": "Falta confirmar tu email. Revisá tu casilla.",
+    "tooManyRequests": "Hiciste demasiados intentos. Esperá un momento y probá de nuevo.",
+    "invalidEmail": "Ese email no parece válido.",
+    "required": "Completá este dato.",
+    "invalidNumber": "Poné un número entero.",
+    "conflict": "Ya no se pudo: la semana se cerró o cambió mientras no había conexión.",
+    "reviewAutoClosed": "La semana se cerró sola como Todo OK antes de que llegara tu revisión: tus cambios no se aplicaron.",
+    "reviewTaken": "Otra persona ya había revisado esta semana: tu revisión no se aplicó."
+  },
+  "roles": {
+    "admin": "Administrador",
+    "adult": "Adulto",
+    "teen": "Adolescente",
+    "child": "Niño"
+  },
+  "auth": {
+    "title": "CasitApp",
+    "subtitle": "Las tareas de la casa, repartidas y con premio.",
+    "email": "Email",
+    "password": "Contraseña",
+    "passwordHint": "Al menos 8 caracteres",
+    "signIn": "Entrar",
+    "signUp": "Crear cuenta",
+    "toRegister": "¿No tenés cuenta? Creá una",
+    "toLogin": "¿Ya tenés cuenta? Entrá",
+    "checkEmail": "Te mandamos un mail para confirmar tu cuenta. Después volvé y entrá con tu email y contraseña.",
+    "passwordTooShort": "La contraseña tiene que tener al menos 8 caracteres.",
+    "forgot": "Olvidé mi contraseña",
+    "forgotTitle": "Recuperar la contraseña",
+    "forgotIntro": "Escribí tu email y te mandamos un enlace para elegir una contraseña nueva.",
+    "forgotSend": "Mandar el enlace",
+    "forgotSent": "Si ese email tiene una cuenta, te mandamos un enlace. Abrilo desde este celular.",
+    "resetTitle": "Elegí una contraseña nueva",
+    "newPassword": "Contraseña nueva",
+    "resetSave": "Guardar y entrar",
+    "resetInvalid": "Este enlace ya no sirve (vence a la hora o se usa una sola vez). Pedí uno nuevo.",
+    "google": "Continuar con Google",
+    "or": "o",
+    "privacy": "Política de privacidad"
+  },
+  "onboarding": {
+    "title": "¡Hola! Armemos tu hogar",
+    "subtitle": "Creá un hogar nuevo o sumate al de tu familia con un código.",
+    "create": "Crear un hogar",
+    "join": "Tengo un código de invitación"
+  },
+  "createHousehold": {
+    "title": "Crear un hogar",
+    "name": "Nombre del hogar",
+    "namePlaceholder": "Casa Pérez",
+    "yourName": "Tu nombre",
+    "template": "¿Quiénes viven en casa?",
+    "submit": "Crear hogar",
+    "templates": {
+      "couple": "Pareja",
+      "family_young_kids": "Familia con niños chicos",
+      "family_teens": "Familia con adolescentes"
+    },
+    "withDefaults": "Empezar con tareas y recompensas sugeridas",
+    "withDefaultsHint": "Te cargamos una lista lista para usar (lavar los platos, barrer, cine, salida a comer…). Después la cambiás como quieras."
+  },
+  "join": {
+    "title": "Unirme a un hogar",
+    "code": "Código de invitación",
+    "codePlaceholder": "Por ejemplo K7M2X9PQ4A",
+    "yourName": "Tu nombre",
+    "submit": "Unirme",
+    "fromLink": "Llegaste con una invitación: el código ya está cargado. Solo falta tu nombre."
+  },
+  "home": {
+    "greeting": "Hola, {{name}}",
+    "points": "{{count}} puntos",
+    "members": "En casa",
+    "invite": "Invitar a alguien",
+    "addProfile": "Agregar un niño o adolescente",
+    "switchProfile": "Cambiar de perfil",
+    "setPin": "Crear o cambiar mi PIN",
+    "childMode": "Estás usando el perfil de {{name}}",
+    "backToMe": "Volver a mi perfil",
+    "tasks": "Tareas del hogar",
+    "validators": "¿Quién revisa a quién?",
+    "rewards": "Recompensas",
+    "vouchers": "Vales",
+    "settings": "Ajustes",
+    "pointsLabel": "Tus puntos",
+    "manage": "Tu hogar"
+  },
+  "invite": {
+    "title": "Invitar a alguien",
+    "role": "¿Quién se suma?",
+    "claimProfile": "¿Es un adolescente que ya tiene perfil?",
+    "newProfile": "No, es una persona nueva",
+    "create": "Crear invitación",
+    "codeLabel": "Código de invitación",
+    "validUntil": "Sirve una sola vez hasta el {{date}}.",
+    "share": "Compartir",
+    "shareMessage": "Sumate a {{household}} en CasitApp.\nAbrí este enlace: {{link}}\nO usá el código: {{code}}",
+    "scan": "Que la otra persona escanee este código con la cámara del celular",
+    "qrLabel": "Código QR de la invitación"
+  },
+  "addProfile": {
+    "title": "Agregar un perfil",
+    "description": "Para chicos que usan el celular de un adulto, sin email ni contraseña.",
+    "name": "Nombre",
+    "kind": "¿Quién es?",
+    "color": "Color",
+    "submit": "Agregar"
+  },
+  "profiles": {
+    "title": "¿Quién usa el celular?",
+    "mine": "Mi perfil",
+    "needPin": "Para usar el perfil de un niño primero tenés que crear tu PIN. Así ellos no pueden volver a tu perfil.",
+    "createPin": "Crear mi PIN",
+    "enterPin": "Poné tu PIN para volver a tu perfil.",
+    "confirm": "Confirmar",
+    "wrongPin": "PIN incorrecto. Después de 5 intentos se bloquea 15 minutos."
+  },
+  "pin": {
+    "title": "Tu PIN",
+    "description": "Sirve para volver a tu perfil cuando un niño usa el celular. Son de 4 a 6 números.",
+    "pin": "PIN",
+    "confirm": "Repetí el PIN",
+    "invalid": "El PIN tiene que tener de 4 a 6 números.",
+    "mismatch": "Los dos PIN no coinciden.",
+    "save": "Guardar PIN",
+    "saved": "Listo, tu PIN quedó guardado."
+  },
+  "week": {
+    "title": "Esta semana",
+    "range": "Del {{start}} al {{end}}",
+    "status": {
+      "open": "En curso",
+      "in_review": "En revisión",
+      "closed": "Cerrada"
+    },
+    "noWeek": "Todavía no está armada la semana.",
+    "noWeekMember": "El administrador todavía no armó la semana.",
+    "createWeek": "Armar la semana",
+    "noTasks": "No tenés tareas esta semana.",
+    "noTasksFor": "{{name}} no tiene tareas esta semana.",
+    "reviewHint": "La semana está en revisión: ya no se pueden marcar tareas.",
+    "closedHint": "La semana ya se cerró.",
+    "priority": "Prioritaria",
+    "free": "Tareas libres",
+    "freeHint": "Las puede tomar cualquiera. Si no se toma, no resta.",
+    "take": "Tomar",
+    "taken": "Tomada",
+    "doneOf": "{{done}} de {{total}}",
+    "markOne": "Marcar una hecha",
+    "unmarkOne": "Sacar una marca",
+    "source": {
+      "free_taken": "Libre",
+      "shared_quota": "Compartida",
+      "assigned": "Asignada"
+    },
+    "summary": "Marcaste {{done}} de {{total}} tareas",
+    "seeTasks": "Ver mis tareas",
+    "optional": "Opcional",
+    "daily": "Diaria",
+    "dailyTarget": "A hoy deberías llevar {{count}}",
+    "priorities": "Prioritarias",
+    "pending_one": "falta {{count}}",
+    "pending_other": "faltan {{count}}"
+  },
+  "reviews": {
+    "pendingTitle": "Para revisar",
+    "card": "Revisá la semana de {{name}}",
+    "cardHint": "Del {{start}} al {{end}}",
+    "title": "Revisión de {{name}}",
+    "intro": "Todo aparece como completo. Tocá Todo OK o cambiá solo lo que estuvo mal.",
+    "allOk": "Todo OK",
+    "confirmChanges": "Confirmar con cambios",
+    "change": "Cambiar",
+    "undo": "Dejar como estaba",
+    "completed": "Completas",
+    "half": "A medio hacer",
+    "incomplete": "Incompletas: {{count}}",
+    "comment": "Comentario (opcional)",
+    "nothing": "No hay tareas para revisar.",
+    "notFound": "Esta revisión ya no está disponible.",
+    "doneTitle": "Listo",
+    "alreadyDone": "Esta revisión ya fue confirmada.",
+    "now": "Revisar ahora",
+    "nowHint": "Podés revisar cuando quieras. Esa persona queda cerrada: no puede cambiar nada más de esta semana.",
+    "saidDone": "Dice que hizo {{done}} de {{total}}"
+  },
+  "tasks": {
+    "title": "Tareas del hogar",
+    "add": "Agregar una tarea",
+    "empty": "Todavía no hay tareas.",
+    "editTitle": "Editar tarea",
+    "newTitle": "Nueva tarea",
+    "name": "Nombre",
+    "icon": "Ícono (un emoji)",
+    "effort": "Esfuerzo",
+    "points": "Puntos por vez",
+    "pointsHint": "Sugerido: bajo 2–3 · medio 4–6 · alto 8–10 · muy alto 15–20.",
+    "kind": "¿Cómo se reparte?",
+    "quantity": "Veces por semana",
+    "priority": "Prioritaria (si no se hace, resta más)",
+    "rotation": "Rota entre las personas cada semana",
+    "active": "Activa",
+    "save": "Guardar",
+    "inactive": "Inactiva",
+    "perWeek": "{{count}} por semana",
+    "weekNote": "Los cambios valen desde la próxima semana que se arme.",
+    "efforts": {
+      "low": "Bajo",
+      "medium": "Medio",
+      "high": "Alto",
+      "very_high": "Muy alto"
+    },
+    "kinds": {
+      "assigned": "Asignada: la hace una persona",
+      "shared": "Compartida: se reparte entre varias",
+      "free": "Libre: la toma quien quiera"
+    },
+    "pointsShort": "{{count}} pts",
+    "maxPerWeek": "Máximo por persona por semana",
+    "maxPerWeekHint": "Vacío = sin tope. Si nadie revisa la semana, las libres no suman solas.",
+    "swipeHint": "Deslizá una tarea hacia la izquierda para eliminarla (los puntos ya ganados no cambian; también se saca de las semanas ya armadas). Si solo querés dejar de usarla, desactivala al editarla.",
+    "cadence": "Frecuencia",
+    "cadences": {
+      "weekly": "En la semana",
+      "daily": "Todos los días",
+      "dailyShort": "Diaria"
+    },
+    "optional": "Opcional",
+    "optionalShort": "Opcional",
+    "optionalHint": "Suma puntos si se hace, pero no resta si no, no corta la racha y no hace falta para desbloquear recompensas. Ideal para cosas del fin de semana.",
+    "dailyMin": "Una tarea diaria tiene que ser al menos 7 por semana."
+  },
+  "validators": {
+    "title": "¿Quién revisa a quién?",
+    "intro": "Cada semana, quien revisa confirma las tareas de la persona. Con una persona alcanza. Los niños no revisan.",
+    "reviewedBy": "La revisa:",
+    "none": "Todavía nadie la revisa: la semana se cerrará sola como Todo OK.",
+    "noCandidates": "No hay nadie más que pueda revisar."
+  },
+  "streak": {
+    "title": "Racha",
+    "weeks_one": "{{count}} semana seguida",
+    "weeks_other": "{{count}} semanas seguidas",
+    "none": "Todavía no tenés racha",
+    "best": "Tu mejor racha: {{count}}",
+    "next": "Si esta semana sale perfecta: +{{pct}} % de bonus",
+    "nextNone": "Si esta semana sale perfecta, la racha sigue.",
+    "hint": "Semana perfecta: todo completo. Ocupado o ausente deja la racha en pausa.",
+    "nextShort": "Semana perfecta: +{{pct}} % de bonus"
+  },
+  "rewards": {
+    "title": "Recompensas",
+    "balance": "Tenés {{count}} puntos",
+    "balanceFor": "{{name}} tiene {{count}} puntos",
+    "request": "Pedir",
+    "requestFor": "Pedir: {{name}}",
+    "missing": "Te faltan {{count}} puntos",
+    "requested": "Pedido enviado. Lo aprueba un adulto y ahí se descuentan los puntos.",
+    "shared": "Para hacer en familia",
+    "empty": "Todavía no hay recompensas.",
+    "add": "Agregar una recompensa",
+    "edit": "Editar",
+    "editTitle": "Recompensa",
+    "name": "Nombre",
+    "icon": "Ícono (un emoji)",
+    "cost": "Costo en puntos",
+    "audience": "¿Para quién es?",
+    "sharedToggle": "Es para hacer en familia o en pareja (la paga quien la pide)",
+    "active": "Disponible",
+    "save": "Guardar",
+    "inactive": "No disponible",
+    "audiences": {
+      "all": "Todos",
+      "adults": "Solo adultos",
+      "minors": "Niños y adolescentes"
+    },
+    "costShort": "{{count}} pts",
+    "pointsOf": "Puntos de {{name}}",
+    "emptyMember": "Todavía no hay recompensas para pedir. Las crea el administrador en Hogar.",
+    "swipeHint": "Deslizá una recompensa hacia la izquierda para eliminarla (también se borran sus vales pedidos). Si solo querés dejar de ofrecerla, desactivala al editarla.",
+    "periods": {
+      "day": "Diarias",
+      "week": "Semanales",
+      "month": "Mensuales",
+      "none": "Sin límite"
+    },
+    "lock": {
+      "tasks_today": "Te faltan {{count}} tareas de hoy",
+      "tasks_week": "Te faltan {{count}} tareas de la semana",
+      "reviewed": "Primero tiene que revisarse tu semana",
+      "others": "Falta que estén al día: {{who}}",
+      "limit_day": "Ya la usaste hoy",
+      "limit_week": "Ya se usó esta semana",
+      "limit_month": "Ya se usó este mes"
+    },
+    "requires": "Se desbloquea cuando",
+    "requiresOptions": {
+      "none": "Siempre disponible",
+      "daily": "Las tareas de hoy están hechas",
+      "weekly": "Las tareas de la semana están completas"
+    },
+    "scope": "Quién tiene que estar al día",
+    "scopeOptions": {
+      "me": "Solo quien la pide",
+      "all": "Todos los del hogar"
+    },
+    "limit": "Cuántas veces",
+    "limitOptions": {
+      "none": "Sin límite",
+      "day": "Una vez por día",
+      "week": "Una vez por semana",
+      "month": "Una vez por mes"
+    }
+  },
+  "vouchers": {
+    "title": "Vales",
+    "toApprove": "Para aprobar",
+    "mine": "Vales de {{name}}",
+    "empty": "Todavía no hay vales.",
+    "noneToApprove": "No hay pedidos pendientes.",
+    "requestedBy": "Pidió {{name}}",
+    "status": {
+      "requested": "Pedido",
+      "approved": "Aprobado",
+      "rejected": "Rechazado",
+      "used": "Usado",
+      "cancelled": "Cancelado"
+    },
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "cancel": "Cancelar pedido",
+    "use": "Marcar como usado",
+    "askAdult": "Mostráselo a un adulto para usarlo.",
+    "ownNeedsOther": "Lo tiene que aprobar otro adulto.",
+    "history": "Historial",
+    "past": "Anteriores"
+  },
+  "availability": {
+    "title": "Mi semana",
+    "titleFor": "Semana de {{name}}",
+    "normal": "Normal",
+    "busy": "Ocupado",
+    "away": "Ausente",
+    "busyHint": "Seguís con tus tareas pero son opcionales: sumás si las hacés y no restás. La racha queda en pausa.",
+    "awayHint": "Tus tareas se reparten ahora entre los demás. Podés tomar libres. La racha queda en pausa.",
+    "awayLocked": "Volver a Normal no recupera las tareas que ya se repartieron: vuelve desde la próxima semana."
+  },
+  "swaps": {
+    "swap": "Intercambiar",
+    "swapTask": "Intercambiar: {{name}}",
+    "title": "Intercambiar tarea",
+    "intro": "Elegí la tarea de otra persona que querés a cambio de {{task}}. Esa persona tiene que aceptar.",
+    "none": "No hay tareas de otras personas para intercambiar.",
+    "sent": "Propuesta enviada. Esperá la respuesta.",
+    "pendingTitle": "Intercambios",
+    "incoming": "{{name}} te propone: te da {{theirs}} y vos le das {{mine}}.",
+    "outgoing": "Esperando a {{name}}: {{mine}} por {{theirs}}.",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "answered": "Listo.",
+    "cancel": "Retirar propuesta"
+  },
+  "offline": {
+    "banner": "Sin conexión. Estás viendo lo último que se cargó.",
+    "pending_one": "{{count}} acción esperando para enviarse.",
+    "pending_other": "{{count}} acciones esperando para enviarse.",
+    "dismiss": "Entendido",
+    "queuedNotice": "Guardado. Se envía solo cuando vuelva la conexión.",
+    "actions": {
+      "mark_done": "Marcar tarea",
+      "take_free": "Tomar tarea libre",
+      "confirm_review": "Confirmar revisión",
+      "request_voucher": "Pedir recompensa",
+      "review_member": "Revisar ahora"
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "privacy": "Privacidad",
+    "analytics": "Compartir datos anónimos de uso",
+    "analyticsHint": "Nos ayuda a mejorar la app. Nunca incluye nombres, tareas ni fotos, y no se usa nunca con perfiles de niños.",
+    "account": "Cuenta",
+    "delete": "Borrar mi cuenta",
+    "deleteTitle": "¿Borrar tu cuenta?",
+    "deleteWarning": "Se borra tu cuenta y no se puede deshacer. Si sos la última persona con cuenta en el hogar, también se borra el hogar con todos sus datos; si no, tu historial queda como «Ex integrante». Si sos el único administrador, primero nombrá a otro.",
+    "deleteConfirm": "Sí, borrar mi cuenta",
+    "version": "Versión {{version}}",
+    "notifications": "Notificaciones",
+    "push": "Recibir avisos en este celular",
+    "pushHint": "Te avisamos cuando hay una semana para revisar, se acreditan tus puntos o hay un pedido para aprobar. Los avisos nunca llevan nombres.",
+    "pushDenied": "No diste el permiso. Podés activarlo desde los ajustes del celular.",
+    "pushUnavailable": "Los avisos todavía no están disponibles en esta versión de la app.",
+    "appearance": "Apariencia",
+    "accent": "Gama de color",
+    "mode": "Modo",
+    "modes": {
+      "auto": "Automático (como el celular)",
+      "light": "Claro",
+      "dark": "Oscuro"
+    },
+    "accents": {
+      "violeta": "Violeta",
+      "oceano": "Océano",
+      "bosque": "Bosque",
+      "atardecer": "Atardecer",
+      "rosa": "Rosa"
+    },
+    "security": "Seguridad",
+    "lock": "Pedir el desbloqueo del celular",
+    "lockHint": "Al abrir la app o volver después de un minuto pide huella, cara o el PIN de este celular.",
+    "privacyPolicy": "Política de privacidad",
+    "deleteHelp": "Cómo borrar tu cuenta"
+  },
+  "defaults": {
+    "title": "¿Empezamos con una lista sugerida?",
+    "hint": "Cargamos tareas y recompensas ya pensadas, con sus puntos. Después podés cambiarlas, desactivarlas o agregar las tuyas.",
+    "load": "Cargar las sugeridas",
+    "done_one": "Listo: se agregó {{count}}.",
+    "done_other": "Listo: se agregaron {{count}}."
+  },
+  "tabs": {
+    "home": "Inicio",
+    "tasks": "Tareas",
+    "rewards": "Premios",
+    "metrics": "Métricas",
+    "home_config": "Hogar"
+  },
+  "hogar": {
+    "config": "Configuración del hogar",
+    "tasks": "Tareas del hogar",
+    "rewards": "Recompensas del hogar",
+    "people": "Personas y administradores",
+    "mine": "Mi perfil",
+    "rules": "Reglas del hogar",
+    "peopleGroup": "Personas"
+  },
+  "people": {
+    "intro": "Los administradores pueden cambiar la configuración del hogar. Podés nombrar a otro adulto como administrador, por ejemplo tu pareja.",
+    "you": "vos",
+    "isAdmin": "Es administrador",
+    "lastAdmin": "Es el único administrador: nombrá a otro antes de dejar de serlo."
+  },
+  "tasksTab": {
+    "mine": "Mías",
+    "of": "De {{name}}",
+    "readOnly": "Solo lectura: son las tareas de {{name}}."
+  },
+  "metrics": {
+    "title": "Métricas",
+    "empty": "Todavía no hay semanas cerradas. Cuando se cierre la primera vas a ver acá cómo les va.",
+    "pointsByWeek": "Puntos por semana",
+    "completion": "Cumplimiento",
+    "completionHint": "Parte de lo comprometido que quedó completo en las últimas semanas.",
+    "topTasks": "Tareas más hechas",
+    "compare": "Comparación",
+    "compareHint": "Puntos ganados y cumplimiento en las últimas semanas.",
+    "history": "Historial de semanas"
+  },
+  "filters": {
+    "search": "Buscar",
+    "all": "Todas",
+    "noResults": "No hay nada con ese filtro.",
+    "open": "Buscar",
+    "close": "Cerrar búsqueda"
+  },
+  "categories": {
+    "label": "Categoría",
+    "task": {
+      "kitchen": "Cocina",
+      "cleaning": "Limpieza",
+      "laundry": "Ropa",
+      "shopping": "Compras",
+      "outdoor": "Afuera y mascotas",
+      "kids": "Chicos",
+      "other": "Otras"
+    },
+    "reward": {
+      "food": "Comida",
+      "outings": "Salidas",
+      "rest": "Descanso",
+      "play": "Juegos",
+      "other": "Otras"
+    }
+  },
+  "rules": {
+    "unlockTitle": "Desbloqueo de recompensas",
+    "unlockIntro": "Algunas recompensas se desbloquean cuando las tareas están hechas (las de hoy o las de la semana). ¿Qué cuenta como \"hecho\"?",
+    "modes": {
+      "marked": "Lo que cada uno marcó",
+      "reviewed": "Solo lo que ya revisó la otra persona",
+      "off": "Sin desbloqueos (todas siempre disponibles)"
+    },
+    "modeHints": {
+      "marked": "Se desbloquea al instante con lo que cada uno marcó como hecho. Si alguien marca de más, la revisión se lo descuenta después.",
+      "reviewed": "Hay que pedirle a quien revisa que apruebe la semana (\"Revisar ahora\") antes de poder usar una recompensa con condición. Es más estricto.",
+      "off": "Las condiciones de las recompensas se ignoran; los límites por día, semana o mes siguen valiendo."
+    }
+  },
+  "lock": {
+    "title": "CasitApp está bloqueada",
+    "unlock": "Desbloquear",
+    "prompt": "Desbloqueá CasitApp"
+  }
+}

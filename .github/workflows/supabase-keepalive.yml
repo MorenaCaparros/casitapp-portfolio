@@ -1,0 +1,31 @@
+# El plan gratis de Supabase pausa el proyecto tras una semana sin actividad.
+# Una consulta por día (que llega hasta la base) lo mantiene despierto y, si el proyecto está caído, avisa con un error.
+name: Mantener Supabase despierto
+
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar la base
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
+            echo "Faltan los secretos SUPABASE_URL y SUPABASE_ANON_KEY" >&2
+            exit 1
+          fi
+          # Sin sesión la base responde 401/403 (las tablas no se leen sin iniciar sesión): llegó igual a Postgres.
+          status=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 \
+            -H "apikey: $SUPABASE_ANON_KEY" \
+            "$SUPABASE_URL/rest/v1/households?select=id&limit=1")
+          echo "Respuesta: $status"
+          case "$status" in
+            200|401|403) exit 0 ;;
+            *) echo "Supabase no respondió bien (¿proyecto pausado?)" >&2; exit 1 ;;
+          esac
